@@ -9,7 +9,7 @@
   "dependencies": {
     "@playwright/test": "^1.13.0",
     "glob": "^7.1.7",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "slugify": "^1.6.0"
   },
   "devDependencies": {},
